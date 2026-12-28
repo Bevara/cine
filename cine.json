@@ -1,0 +1,40 @@
+{
+    "name": "cine",
+    "version": "1.0.0",
+    "description": "Phantom Cine reader",
+    "filters": [
+        "cinedec"
+    ],
+    "help": "This filter reads the Cine files of Phantom high-speed cameras and develops their pictures: white balance, interpolation of the colours and curve of BT.709, in YUV 4:2:0, 8 bits.",
+    "support": [
+        "video"
+    ],
+    "sources": "https://github.com/Bevara/cine",
+    "filter_source": {
+        "cinedec": "dec_cine.c"
+    },
+    "Format": [
+        "Phantom Cine"
+    ],
+    "using": ["mm_solver_1.0.1", "mm_solver_1.0.2", "mm_solver_1.0.3", "mm_solver_1.0.4", "mm_solver_1.0.5", "mm_solver_1.0.6", "mm_solver_1.0.7", "mm_solver_1.0.8", "mm_solver_1.0.9", "mm_solver_1.0.10", "mm_solver_1.0.11", "mm_solver_1.0.14", "mm_solver_1.0.15", "mm_solver_1.0.17", "mm_solver_1.0.18", "mm_solver_1.0.19"],
+    "runtime": {
+        "cinedec": {
+            "outputs": [
+                {
+                    "property": "GF_PROP_PID_PIXFMT",
+                    "format": [
+                        "GF_PIXEL_YUV"
+                    ]
+                }
+            ]
+        }
+    },
+    "patents": {
+        "status": "royalty-free",
+        "note": "Uncompressed samples; the format is documented by Vision Research",
+        "checked": "2026-12-28"
+    },
+    "extension": {
+        "cine": "video"
+    }
+}
